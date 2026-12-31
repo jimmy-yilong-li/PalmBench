@@ -1,0 +1,181 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="528" height="1510" viewBox="0 0 528 1510" role="img" aria-labelledby="title description">
+  <title id="title">PalmBenchV2 — mobile LLMs in everyday use</title>
+  <desc id="description">Concept in development. Before a run, an agent plans the actions of a simulated user. Real phones replay the actions during inference. Measurements cover model speed and the effects on other phone activity. The agent can revise the session between runs.</desc>
+  <defs>
+    <style>
+      text {font-family: Arial, Helvetica, sans-serif; fill:#132b43}
+      .brand {font-size:48px; font-weight:700; letter-spacing:-2px}
+      .tag {font-size:27px; letter-spacing:-.4px}
+      .heading {font-size:31px; font-weight:700; letter-spacing:-.7px}
+      .label {font-size:26px; font-weight:700; letter-spacing:-.45px}
+      .copy {font-size:23px; fill:#364e63}
+      .small {font-size:19px; font-weight:700}
+      .stroke {fill:none;stroke-linecap:round;stroke-linejoin:round}
+      .ink {stroke:#142e48;stroke-width:4}
+      .connector {stroke:#42637d;stroke-width:3}
+    </style>
+    <linearGradient id="canvas" x2="1" y2="1">
+      <stop stop-color="#fbfaff"/><stop offset=".55" stop-color="#f7faff"/><stop offset="1" stop-color="#f2fbfa"/>
+    </linearGradient>
+    <linearGradient id="case" x1="0" y1="0" x2=".85" y2="1">
+      <stop stop-color="#49657d"/><stop offset=".48" stop-color="#142b43"/><stop offset="1" stop-color="#233d55"/>
+    </linearGradient>
+    <linearGradient id="mountains" x2="0" y2="1">
+      <stop stop-color="#89d5f4"/><stop offset="1" stop-color="#d4f4ee"/>
+    </linearGradient>
+    <linearGradient id="visor" x2=".2" y2="1">
+      <stop stop-color="#304562"/><stop offset="1" stop-color="#172944"/>
+    </linearGradient>
+    <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1.8" fill="#9fc0da" opacity=".52"/>
+    </pattern>
+    <g id="inference">
+      <rect width="102" height="39" rx="9" fill="#e3f6f3"/>
+      <g transform="translate(11 11)" class="stroke" stroke="#007c78" stroke-width="2">
+        <rect width="16" height="16" rx="3"/><rect x="5" y="5" width="6" height="6" rx="1" fill="#007c78"/>
+        <path d="M4 -3v3m8 -3v3M4 16v3m8 -3v3M-3 4h3m-3 8h3m16 -8h3m-3 8h3"/>
+      </g>
+      <path d="M42 19h4m6 0h4m6 0h4m6 0h4m6 0h4" stroke="#65b6ac" stroke-width="3"/>
+      <path d="M42 16v7m8 -11v15m8 -20v25m8 -18v11m8 -15v19m8 -15v11m8 -8v5" class="stroke" stroke="#008783" stroke-width="4"/>
+    </g>
+  </defs>
+  <rect id="background" x="1" y="1" width="526" height="1508" rx="24" fill="url(#canvas)" stroke="#d5e3ee" stroke-width="2"/>
+  <g id="masthead">
+    <text x="28" y="61" class="brand" style="font-size:41px">PalmBench<tspan fill="#5444c8">V2</tspan></text>
+    <text x="29" y="105" class="tag">Mobile LLMs in everyday use</text>
+    <g transform="translate(312 29) scale(.81)">
+      <rect width="236" height="44" rx="22" fill="#eeeaff" stroke="#dad2ff"/>
+      <circle cx="24" cy="22" r="6" fill="#614bd3"/>
+      <text x="43" y="29" class="small" style="fill:#513bb5;letter-spacing:1px;font-size:17px">IN DEVELOPMENT</text>
+    </g>
+    <path d="M28 133H500" stroke="#d6e2ee" stroke-width="2"/>
+  </g>
+
+  <g id="simulated-user" transform="translate(243 27)" text-anchor="middle">
+    <text class="heading" y="157">Simulated user</text>
+    <g id="session-authoring" transform="translate(0 258)">
+      <rect x="-139" y="-64" width="272" height="122" fill="url(#dots)"/>
+      <ellipse cx="-6" cy="12" rx="100" ry="69" fill="#e8e6ff"/>
+      <g class="stroke ink">
+        <path d="M-16 -24v-24"/>
+        <circle cx="-16" cy="-51" r="8" fill="#ffbc63"/>
+        <rect x="-94" y="3" width="155" height="34" rx="13" fill="#8975f4"/>
+        <rect x="-81" y="-25" width="129" height="88" rx="31" fill="#fff"/>
+        <path d="M-75 37q2 23 26 24h66q20 0 25-19-13 10-28 10h-59q-17 0-30-15" stroke="none" fill="#dad9ff"/>
+        <rect x="-65" y="-9" width="99" height="51" rx="20" fill="url(#visor)" stroke="none"/>
+        <path d="M-33 12v11m36-11v11" stroke="#6af0d3" stroke-width="9"/>
+      </g>
+      <g transform="translate(36 -68)">
+        <path d="M14 0h55a14 14 0 0 1 14 14v23a14 14 0 0 1-14 14H33L15 64V51A15 15 0 0 1 0 36V14A14 14 0 0 1 14 0Z" fill="#6150d2" stroke="#f9f9ff" stroke-width="3"/>
+        <g fill="white"><circle cx="24" cy="25" r="4"/><circle cx="41" cy="25" r="4"/><circle cx="58" cy="25" r="4"/></g>
+      </g>
+      <path d="M-110 -32v-20m-10 10h20m-2 -14 6-6" class="stroke" stroke="#8b7cea" stroke-width="4"/>
+    </g>
+    <g id="user-actions" transform="translate(0 367)">
+      <path d="M-112 0h224" stroke="#a99ce9" stroke-width="3"/>
+      <path class="stroke" d="m-56 -6 7 6-7 6m109 -12 7 6-7 6" stroke="#7660d4" stroke-width="3"/>
+      <g fill="#fff" stroke="#a99ce9" stroke-width="2">
+        <circle cx="-108" r="24"/><circle r="24"/><circle cx="108" r="24"/>
+      </g>
+      <g class="stroke" stroke="#5947c2" stroke-width="2.6">
+        <g transform="translate(-108 0)">
+          <rect x="-15" y="-10" width="30" height="20" rx="3"/>
+          <path d="M-9-4h.5m5.5 0h.5m5.5 0h.5m5.5 0h.5M-9 1h.5m5.5 0h.5m5.5 0h.5m5.5 0h.5M-5 6h10"/>
+        </g>
+        <path d="M-13-1 13-13 5 13-1 5Zm12 6 14-18M-1 5l-5 6V3"/>
+        <path d="M93 0q15-21 30 0-15 21-30 0z"/><circle cx="108" cy="0" r="5"/>
+      </g>
+      <g class="small"><text x="-108" y="49">Type</text><text y="49">Send</text><text x="108" y="49">Read</text></g>
+    </g>
+    <text class="copy" y="466">An agent plans each step.</text>
+    <text class="copy" y="496">Timing reflects real user behavior.</text>
+  </g>
+  <g id="on-device-replay" transform="translate(243 475)" text-anchor="middle">
+    <text class="heading" y="157">On-device replay</text>
+    <ellipse cx="0" cy="299" rx="191" ry="118" fill="#dbf3f1"/>
+    <ellipse cx="0" cy="299" rx="171" ry="102" fill="none" stroke="#a8ded7" stroke-width="2" stroke-dasharray="5 7"/>
+    <g id="android" transform="translate(-150 181)">
+      <rect x="-2" y="4" width="136" height="219" rx="19" fill="#9cbcbf" opacity=".39"/>
+      <rect x="129" y="47" width="6" height="38" rx="3" fill="#24374c"/>
+      <rect x="129" y="100" width="6" height="22" rx="3" fill="#24374c"/>
+      <rect width="132" height="218" rx="18" fill="url(#case)" stroke="#122a40" stroke-width="2.5"/>
+      <rect x="6" y="6" width="120" height="206" rx="12" fill="#fff"/>
+      <circle cx="66" cy="15" r="4" fill="#172e45"/>
+      <g transform="translate(15 32)">
+        <rect x="27" width="75" height="28" rx="10" fill="#6151d4"/>
+        <path d="M90 24l10 9V18" fill="#6151d4"/>
+        <path d="M39 14h49" stroke="#f5f6ff" stroke-width="4.5" class="stroke"/>
+        <path d="M0 51q0-10 10-10h62q10 0 10 10v25q0 10-10 10H12L0 93Z" fill="#e4eaf2"/>
+        <path d="M12 56h57m-57 14h37" stroke="#758da4" stroke-width="5" class="stroke"/>
+        <circle cx="6" cy="107" r="3" fill="#7561d5"/><circle cx="17" cy="107" r="3" fill="#a597e9"/><circle cx="28" cy="107" r="3" fill="#c6b8fc"/>
+      </g>
+      <use href="#inference" x="15" y="154"/>
+      <path d="M45 204h42" stroke="#24374d" stroke-width="3.5" class="stroke"/>
+      <text x="66" y="248" class="small">Android</text>
+    </g>
+    <g id="ios" transform="translate(18 181)">
+      <rect x="-2" y="4" width="136" height="219" rx="29" fill="#9cbcbf" opacity=".39"/>
+      <path d="M-1 49v15m0 10v20m0 10v20m134-52v32" class="stroke" stroke="#24374c" stroke-width="5"/>
+      <rect width="132" height="218" rx="28" fill="url(#case)" stroke="#122a40" stroke-width="2.5"/>
+      <rect x="6" y="6" width="120" height="206" rx="22" fill="#fff"/>
+      <rect x="44" y="11" width="44" height="11" rx="5.5" fill="#172e45"/>
+      <g id="video" transform="translate(13 33)">
+        <rect width="106" height="72" rx="7" fill="url(#mountains)"/>
+        <circle cx="79" cy="20" r="11" fill="#ffcd74"/>
+        <path d="M0 49 30 15 53 41 68 28 106 62v5H0Z" fill="#528ca4"/>
+        <path d="m20 26 10-11 11 13-10-5-4 4Z" fill="#fafafa"/>
+        <path d="M0 40Q20 35 52 51T106 38v27q0 7-7 7H7q-7 0-7-7Z" fill="#127c7b"/>
+        <circle cx="53" cy="36" r="16" fill="#122d4a" opacity=".85"/>
+        <path d="M50 28v16l11-8Z" fill="white"/>
+        <path d="M3 84h100" class="stroke" stroke="#dbe5f1" stroke-width="4"/>
+        <path d="M3 84h43" class="stroke" stroke="#5f52ce" stroke-width="4"/>
+        <circle cx="46" cy="84" r="4" fill="#5f52ce"/>
+        <path d="M4 98h72M4 107h42" class="stroke" stroke="#afbfce" stroke-width="4"/>
+      </g>
+      <use href="#inference" x="15" y="154"/>
+      <path d="M45 204h42" stroke="#24374d" stroke-width="3.5" class="stroke"/>
+      <text x="66" y="248" class="small">iOS</text>
+    </g>
+    <text class="copy" y="466">Phones replay the same task</text>
+    <text class="copy" y="496">across models and runtimes.</text>
+  </g>
+  <g id="measurements" transform="translate(69 917)">
+    <text class="heading" x="174" y="157" text-anchor="middle">What we measure</text>
+    <g id="model-performance" transform="translate(0 208)">
+      <circle cx="35" cy="31" r="34" fill="#e7e4ff"/>
+      <g class="stroke" stroke="#5943c5" stroke-width="3.5">
+        <path d="M17 42a21 21 0 1 1 36 0M35 34l11-13"/>
+        <circle cx="35" cy="34" r="3.5" fill="#5943c5"/>
+        <path d="m20 30 3 1m3-12 2 3m8-7v3"/>
+      </g>
+      <text x="87" y="27" class="label">Model performance</text>
+      <text x="87" y="65" class="copy">Time to first token</text>
+      <text x="87" y="96" class="copy">Tokens per second</text>
+    </g>
+    <path d="M1 344h345" stroke="#d2e2ea" stroke-width="2"/>
+    <g id="user-experience" transform="translate(0 375)">
+      <circle cx="35" cy="31" r="34" fill="#d2f1eb"/>
+      <g class="stroke" stroke="#007972" stroke-width="3.5">
+        <rect x="14" y="15" width="42" height="33" rx="5"/>
+        <path d="M15 34h9l5-9 7 16 6-12 4 5h9"/>
+      </g>
+      <text x="87" y="27" class="label">User experience</text>
+      <text x="87" y="65" class="copy">Frame delays as you</text>
+      <text x="87" y="96" class="copy">scroll, chat or watch video</text>
+    </g>
+  </g>
+  <g id="data-flow" class="stroke connector">
+    <path d="M243 542v39m-9-10 9 11 9-11M243 988v39m-9-10 9 11 9-11"/>
+  </g>
+  <g id="between-runs">
+    <g class="stroke" stroke="#7463ce" stroke-width="3">
+      <path d="M428 1325h32q24 0 24-24V345q0-24-24-24h-37" stroke-dasharray="7 7"/>
+      <path d="m434 312-12 9 12 9"/>
+      <path d="M78 1424h332" opacity=".3" stroke-width="2"/>
+    </g>
+    <g text-anchor="middle">
+      <text x="264" y="1457" style="fill:#5243ae;font-size:22px;font-weight:600">Between runs, the agent uses</text>
+      <text x="264" y="1485" style="fill:#5243ae;font-size:22px;font-weight:600">feedback to revise the plan.</text>
+    </g>
+  </g>
+</svg>

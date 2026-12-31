@@ -1,29 +1,77 @@
-# PalmBench: A Comprehensive Benchmark of Compressed Large Language Models on Mobile Platforms
+<h1 align="center">PalmBench: A Comprehensive Benchmark of Compressed Large Language Models on Mobile Platforms</h1>
 
-![PalmBench](./teaser2.png)
+<p align="center">
+  <strong>International Conference on Learning Representations (ICLR 2025)</strong>
+</p>
 
-## Overview
+<p align="center">
+  Yilong Li<sup>1</sup>, Jingyu Liu<sup>1</sup>, Hao Zhang<sup>1</sup>, Badri Narayanan Murali Krishnan<sup>1</sup>,<br>
+  Utkarsh Sharma<sup>1</sup>, Shuai Zhang<sup>2</sup>, Yijing Zeng<sup>1</sup>, Jayaram Raghuram<sup>1</sup>, Suman Banerjee<sup>1</sup>
+</p>
 
-**PalmBench** is a lightweight, all-in-one automated benchmarking framework designed to evaluate compressed **Large Language Models (LLMs)** on mobile devices. It provides comprehensive insights into resource efficiency, accuracy, and the impact of quantization on mobile LLM performance.
+<p align="center">
+  <sup>1</sup>University of Wisconsin–Madison &nbsp; &nbsp; <sup>2</sup>Amazon Web Services AI
+</p>
 
-### 📌 Key Features:
-- **Automated Benchmarking**: Evaluate LLMs with different quantization settings on mobile platforms.
-- **Resource Efficiency Analysis**: Assess memory usage, GPU execution time, and power consumption.
-- **Accuracy and Hallucination Study**: Measure performance degradation and analyze hallucination/toxicity trends in quantized models.
+<p align="center">
+  <a href="https://proceedings.iclr.cc/paper_files/paper/2025/file/a647405740b28a61311ac9cff28772e5-Paper-Conference.pdf">Paper</a> &nbsp;·&nbsp;
+  <a href="https://proceedings.iclr.cc/paper_files/paper/2025/hash/a647405740b28a61311ac9cff28772e5-Abstract-Conference.html">ICLR Proceedings</a> &nbsp;·&nbsp;
+  <a href="#published-results">Results</a> &nbsp;·&nbsp;
+  <a href="#citation">BibTeX</a>
+</p>
 
-## 📖 Abstract
+## News
 
-Deploying large language models (LLMs) locally on mobile devices is advantageous in scenarios where transmitting data to remote cloud servers is either undesirable due to **privacy concerns** or **impractical due to network constraints**. 
+**December 2026 · PalmBenchV2 is in development.** We plan to release it soon in a separate repository.
 
-However, local deployment also presents challenges, particularly in balancing **quality (generative performance), latency, and throughput** within mobile hardware limitations.
+How fast can a language model respond on your phone? Does scrolling or video playback stutter while it runs?
 
-**PalmBench** provides a **comprehensive benchmark** of various popular LLMs under different **quantization configurations** (both weights and activations) across multiple mobile platforms with varying hardware capabilities.
+<picture>
+  <source media="(max-width: 740px)" srcset="assets/palmbench-v2-mobile.svg">
+  <img src="assets/palmbench-v2.svg" alt="PalmBenchV2 design in progress. An agent plans a simulated user’s actions. Android and iOS phones replay them during inference. Model speed and interface responsiveness inform the next run.">
+</picture>
 
-Unlike traditional benchmarks that assess full-scale models on high-end GPU clusters, **PalmBench** focuses on:
-1. **Energy Efficiency & Throughput**: Differences in energy consumption and speed across mobile platforms.
-2. **Quantization Impact**: Effect on memory usage, GPU execution time, and power consumption.
-3. **Accuracy vs. Compression Trade-off**: Measuring performance degradation and evaluating hallucination & toxicity frequency in compressed LLMs.
+We’re building a shared baseline for comparing models and runtimes on real phones. The diagram shows our current design, which will evolve as we test more devices, apps and workloads.
 
-## 🚀 Installation
+## PalmBench at ICLR 2025
 
-On the way.....
+The original PalmBench study examined how model compression affects resource use and answer quality on mobile and edge devices. We varied the model, quantization scheme, inference engine and hardware.
+
+## Published results
+
+The links below open the relevant pages of the conference paper. See [Section 4.1](https://proceedings.iclr.cc/paper_files/paper/2025/file/a647405740b28a61311ac9cff28772e5-Paper-Conference.pdf#page=6) for the experimental setup.
+
+| Measurement | Where to find it |
+|---|---|
+| Memory use, CPU utilization and GPU utilization | [Figures 2–4](https://proceedings.iclr.cc/paper_files/paper/2025/file/a647405740b28a61311ac9cff28772e5-Paper-Conference.pdf#page=7) |
+| GPU memory traffic and memory use across devices | [Figures 5–6](https://proceedings.iclr.cc/paper_files/paper/2025/file/a647405740b28a61311ac9cff28772e5-Paper-Conference.pdf#page=8) |
+| Prefill and decoding throughput | [Figure 7](https://proceedings.iclr.cc/paper_files/paper/2025/file/a647405740b28a61311ac9cff28772e5-Paper-Conference.pdf#page=8) |
+| Exact match, F1 and MT-Bench scores | [Figures 8–9](https://proceedings.iclr.cc/paper_files/paper/2025/file/a647405740b28a61311ac9cff28772e5-Paper-Conference.pdf#page=9) |
+| Power consumption and temperature | [Table 3](https://proceedings.iclr.cc/paper_files/paper/2025/file/a647405740b28a61311ac9cff28772e5-Paper-Conference.pdf#page=10) |
+| Hallucination and toxicity evaluation | [Section 4.7](https://proceedings.iclr.cc/paper_files/paper/2025/file/a647405740b28a61311ac9cff28772e5-Paper-Conference.pdf#page=10) |
+
+## Research materials
+
+- **Model evaluation** — [Exact-match questions and references](dataset/exact_match/), [MT-Bench judge prompts](dataset/mtbench/judge_prompts.jsonl) and [hallucination evaluation data](dataset/Hallucination/).
+- **Android profiling** — [Trace collection instructions](agi_script/readme.txt), [Perfetto configuration](agi_script/config.pbtx) and [trace analysis script](agi_script/analysis.py).
+
+To reproduce a measurement, match the model, runtime, device and workload to the experimental setup in the paper.
+
+## Citation
+
+If you use PalmBench in your research, please cite the conference paper.
+
+```bibtex
+@inproceedings{ICLR2025_a6474057,
+  author    = {Li, Yilong and Liu, Jingyu and Zhang, Hao and
+               Murali Krishnan, Badri Narayanan and Sharma, Utkarsh and Zhang, Shuai and
+               Zeng, Yijing and Raghuram, Jayaram and Banerjee, Suman},
+  booktitle = {International Conference on Learning Representations},
+  editor    = {Y. Yue and A. Garg and N. Peng and F. Sha and R. Yu},
+  pages     = {66434--66452},
+  title     = {{PalmBench}: A Comprehensive Benchmark of Compressed Large Language Models on Mobile Platforms},
+  url       = {https://proceedings.iclr.cc/paper_files/paper/2025/file/a647405740b28a61311ac9cff28772e5-Paper-Conference.pdf},
+  volume    = {2025},
+  year      = {2025}
+}
+```
