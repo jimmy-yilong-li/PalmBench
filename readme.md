@@ -57,6 +57,16 @@ The links below open the relevant pages of the conference paper. See [Section 4.
 
 To reproduce a measurement, match the model, runtime, device and workload to the experimental setup in the paper.
 
+## V1 experiment automation
+
+Use the [agent and command-line interface](automation/README.md) to list existing questions, check a local or phone-based inference server and repeat a first-turn prompt. With Python 3.11 or later, you can inspect the available question IDs without a phone.
+
+```sh
+python3 -m automation cases
+```
+
+Runs require an existing compatible server. The tool reports host round-trip time and server-reported token counts. These diagnostics are separate from the paper’s results and the planned V2 benchmark.
+
 ## Citation
 
 If you use PalmBench in your research, please cite the conference paper.
